@@ -10,6 +10,8 @@
   - 보호 프록시: 접근 권한 제어
   - 스마트 프록시: 추가 기능 제공 (예: 참조 카운팅, 로깅)
 
+### 컴포지션
+
 ```javascript
 class RealSubject {
   request() {
